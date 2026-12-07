@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1. التخطيط الرئيسي لشاشة الدليل يحتوي على مربع اختيار للفلترة وقائمة الخبراء -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- 2. خانة اختيار لتصفية الخبراء المتاحين فقط -->
+    <CheckBox
+        android:id="@+id/cbDisponiblesUniquement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Afficher uniquement les disponibles"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- 3. قائمة عرض الخبراء المخصصة -->
+    <ListView
+        android:id="@+id/lvExperts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:divider="#CCCCCC"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>
